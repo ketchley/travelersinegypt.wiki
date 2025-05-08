@@ -49,4 +49,5 @@ X: https://iiif.archive.org/image/iiif/3/ [ia_ident] J%2F [ia_ident] _jp2.zip%2F
 Y: https://iiif.archive.org/image/iiif/3/ [ia_ident] %2F [ia_ident] _jp2.zip%2F [ia_ident] _jp2%2F [ia_ident] _0002.jp2/full/,450/0/default.jpg
 
 Z: https://iiif.archive.org/image/iiif/3/ [ia_ident] %2F [ia_ident] _jp2.zip%2F [ia_ident] _jp2%2F [ia_ident] _0001.jp2/full/,450/0/default.jpg
+
 18. Now you’ve filled out all the metadata fields. Plug the travelers-metadata csv back into the repository and double check that your new item is displaying the way you want it to!
