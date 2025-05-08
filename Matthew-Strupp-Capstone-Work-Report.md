@@ -39,9 +39,14 @@ One of the major goals of this project was to create a digital collection that i
 14. Column U should contain the same link as column Q.
 15. Column V links to the item’s IIIF manifest. It follows the recipe: https://iiif.archive.org/iiif/3/ [ia_ident] /manifest.json
 16. Columns W and X link to the image_small and image_thumb derived from the IIF manifest. Here are the recipes for these columns.
+
 W: https://iiif.archive.org/image/iiif/3/ [ia_ident] J%2F [ia_ident] _jp2.zip%2F [ia_ident] _jp2%2F [ia_ident] _0000.jp2/full/,800/0/default.jpg
+
 X: https://iiif.archive.org/image/iiif/3/ [ia_ident] J%2F [ia_ident] _jp2.zip%2F [ia_ident] _jp2%2F [ia_ident] _0000.jp2/full/,450/0/default.jpg
+
 17. Columns Y and Z provide an alternative second and third page to use as a thumbnail or image_small if the first page isn’t the actual book cover. Here are the recipes for these columns:
+
 Y: https://iiif.archive.org/image/iiif/3/ [ia_ident] %2F [ia_ident] _jp2.zip%2F [ia_ident] _jp2%2F [ia_ident] _0002.jp2/full/,450/0/default.jpg
+
 Z: https://iiif.archive.org/image/iiif/3/ [ia_ident] %2F [ia_ident] _jp2.zip%2F [ia_ident] _jp2%2F [ia_ident] _0001.jp2/full/,450/0/default.jpg
 18. Now you’ve filled out all the metadata fields. Plug the travelers-metadata csv back into the repository and double check that your new item is displaying the way you want it to!
